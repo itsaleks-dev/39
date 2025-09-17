@@ -3,6 +3,10 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 
+import StatefulComponent from './components/StatefulComponent'
+import StatelessComponent from './components/StatelessComponent'
+import ClassComponent from './components/ClassComponent'
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -28,6 +32,10 @@ function App() {
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
+
+      <StatefulComponent />
+      <StatelessComponent message="HELLO I am component (stateless)" />
+      <ClassComponent />
     </>
   )
 }
